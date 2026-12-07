@@ -6,6 +6,9 @@ Passo a passo para montar o portal do time de SAP Basis como app de tela (Canvas
 | --- | --- |
 | `README.md` | Este guia |
 | `Portal-Basis-listas.xlsx` | Planilha com uma tabela por aba, para criar oito das nove listas no SharePoint (Novo > Lista > Do Excel) |
+| `demo/portal-basis-demo.html` | Protótipo navegável do portal, com dados fictícios. Serve de molde visual para montar as telas |
+
+Para ver a demo, baixe o arquivo e abra no navegador. Na faixa escura do topo, "Ver como administrador" mostra os botões de edição e "Ver mapeamento Power Apps" mostra qual controle e fórmula corresponde a cada bloco.
 
 Os links para o handoff e para o documento de estrutura apontam para páginas privadas no Claude e só abrem para quem tiver acesso a elas.
 
