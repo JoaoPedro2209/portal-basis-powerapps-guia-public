@@ -7,14 +7,18 @@ Passo a passo para montar o portal do time de SAP Basis como app de tela (Canvas
 | `README.md` | Este guia |
 | `Portal-Basis-listas.xlsx` | Planilha com uma tabela por aba, para criar oito das nove listas no SharePoint (Novo > Lista > Do Excel) |
 | `demo/portal-basis-demo.html` | Protótipo navegável do portal, com dados fictícios. Serve de molde visual para montar as telas |
+| `docs/handoff.md` | Especificação tela a tela: tokens de cor e fonte, medidas, estados e fórmulas para montar no Power Apps |
+| `docs/acessibilidade.md` | Auditoria WCAG 2.1 AA da demo, com o equivalente de cada correção no Power Apps |
+| `docs/ux-copy.md` | Revisão dos textos de botões, erros e confirmações, com vocabulário fixo e regras de tom |
+| `docs/teste-usabilidade.md` | Roteiro de teste com 3 pessoas de outros times, tarefas e folha de observação |
 
 Para ver a demo, baixe o arquivo e abra no navegador. Na faixa escura do topo, "Ver como administrador" mostra os botões de edição e "Ver mapeamento Power Apps" mostra qual controle e fórmula corresponde a cada bloco.
 
-Os links para o handoff e para o documento de estrutura apontam para páginas privadas no Claude e só abrem para quem tiver acesso a elas.
+O link para o documento de estrutura aponta para uma página privada no Claude e só abre para quem tiver acesso a ela.
 
 ## Visão geral
 
-A demo é uma página HTML e o Power Apps Canvas não importa HTML: o portal é recriado no Power Apps Studio, tela por tela, com as listas do SharePoint como fonte de dados. A demo e o [handoff](https://claude.ai/artifact/QuRaqsz5QQj5xj9paknJV5) servem de molde, com medidas, cores, textos e fórmulas.
+A demo é uma página HTML e o Power Apps Canvas não importa HTML: o portal é recriado no Power Apps Studio, tela por tela, com as listas do SharePoint como fonte de dados. A demo e o [handoff](docs/handoff.md) servem de molde, com medidas, cores, textos e fórmulas.
 
 O caminho, nesta ordem:
 
@@ -118,7 +122,7 @@ O formato interno dos apps de tela (arquivos `.pa.yaml`) é só para leitura: ed
 
 ## Parte 4 — Montar as telas
 
-Medidas, cores e estados de cada tela estão no [handoff](https://claude.ai/artifact/QuRaqsz5QQj5xj9paknJV5). Esta parte diz a ordem de montagem e as fórmulas que ligam cada controle às listas.
+Medidas, cores e estados de cada tela estão no [handoff](docs/handoff.md). Esta parte diz a ordem de montagem e as fórmulas que ligam cada controle às listas.
 
 **Ordem de montagem**
 
